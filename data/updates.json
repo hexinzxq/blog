@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:28:51Z",
+  "generated_at": "2026-12-02T09:35:05Z",
   "window_days": 14,
   "owner": "hexinzxq",
   "totals": {
@@ -7,6 +7,55 @@
     "repos": 3
   },
   "entries": [
+    {
+      "repo": "planbrief",
+      "message": "fix: a note that moved is not deleted by the next save",
+      "short": "19c3a78",
+      "date": "2026-12-02T05:31:33Z",
+      "url": "https://github.com/hexinzxq/planbrief/commit/19c3a7824442eb803faf2e5aa4a45b38a37939bc"
+    },
+    {
+      "repo": "planbrief",
+      "message": "fix: the page counts the blocks that take a note",
+      "short": "4b08d7b",
+      "date": "2026-12-02T04:31:07Z",
+      "url": "https://github.com/hexinzxq/planbrief/commit/4b08d7b7da8efb30c44f4e0550eadaeaaad5b038"
+    },
+    {
+      "repo": "planbrief",
+      "message": "fix: a note on a horizontal rule no longer crashes the brief",
+      "short": "f9da20f",
+      "date": "2026-12-02T00:01:22Z",
+      "url": "https://github.com/hexinzxq/planbrief/commit/f9da20f528bdf2379799faffbb2d78f391e64e81"
+    },
+    {
+      "repo": "planbrief",
+      "message": "fix: a stale tab cannot delete the wrong note",
+      "short": "b80507a",
+      "date": "2026-12-01T13:30:28Z",
+      "url": "https://github.com/hexinzxq/planbrief/commit/b80507a3559a595d2d58fa5ae87c4bd26d5c28d6"
+    },
+    {
+      "repo": "planbrief",
+      "message": "feat: the brief dialog copies for real",
+      "short": "5a66bee",
+      "date": "2026-12-01T10:30:25Z",
+      "url": "https://github.com/hexinzxq/planbrief/commit/5a66bee3ee3da44a6a50ef5d13545c6b8a499af3"
+    },
+    {
+      "repo": "planbrief",
+      "message": "feat: delete a saved note, from the page or the api",
+      "short": "7c5b28d",
+      "date": "2026-12-01T05:30:34Z",
+      "url": "https://github.com/hexinzxq/planbrief/commit/7c5b28d3896fcfe90787b83978b8c38622b6f41b"
+    },
+    {
+      "repo": "planbrief",
+      "message": "fix: a saved note is not left looking unsaved in its box",
+      "short": "be1d13c",
+      "date": "2026-12-01T04:30:24Z",
+      "url": "https://github.com/hexinzxq/planbrief/commit/be1d13c4745d8ef7613674cc44e90dd54fb07ff7"
+    },
     {
       "repo": "planbrief",
       "message": "feat: the bar counts drafts that are not in the brief yet",
@@ -237,55 +286,6 @@
       "short": "6bf3e8f",
       "date": "2026-11-25T04:30:29Z",
       "url": "https://github.com/hexinzxq/tracesum/commit/6bf3e8f7c434a89942df151c475ca6df9cdb9221"
-    },
-    {
-      "repo": "tracesum",
-      "message": "feat: the buckets say where the rest of the main thread went",
-      "short": "17cdeee",
-      "date": "2026-11-25T00:01:14Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/17cdeeecad467a1dbf41aebb8b17d4ca7934927f"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: an out-of-range port is a sentence, not a traceback",
-      "short": "09c6b83",
-      "date": "2026-11-24T13:30:24Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/09c6b8301af806981767fd2111caf12a15068b88"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: name an unnamed thread by its tid, and show its task count",
-      "short": "1761204",
-      "date": "2026-11-24T10:30:39Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/1761204d42524a29ab51816e07f1b543c19038a5"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: a truncated thread list says how many there are",
-      "short": "d4da524",
-      "date": "2026-11-24T05:30:32Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/d4da524959ca773c3dd85b13abaf918378d3d5b7"
-    },
-    {
-      "repo": "tracesum",
-      "message": "feat: print the other threads, not just the main one",
-      "short": "75dda3e",
-      "date": "2026-11-24T04:30:23Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/75dda3e9eb19be471de9d500ce0a2b8e0939778e"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: say when the main thread is a guess",
-      "short": "be726f3",
-      "date": "2026-11-24T00:00:29Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/be726f304616fd72b0fc7b6086a72cddce19edbb"
-    },
-    {
-      "repo": "tracesum",
-      "message": "docs: --long-ms in the quickstart and the exit code",
-      "short": "b1a9156",
-      "date": "2026-11-23T13:31:20Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/b1a9156e91cfde0de5424cbe8b890e2d8aa216a7"
     }
   ]
 }
