@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:35:05Z",
+  "generated_at": "2026-12-03T13:57:42Z",
   "window_days": 14,
   "owner": "hexinzxq",
   "totals": {
@@ -7,6 +7,13 @@
     "repos": 3
   },
   "entries": [
+    {
+      "repo": "planbrief",
+      "message": "fix: a two-line note stays one list item in the brief",
+      "short": "a9668dd",
+      "date": "2026-12-02T10:30:43Z",
+      "url": "https://github.com/hexinzxq/planbrief/commit/a9668ddff919479ed50bd4c0a2e6ba4736462c0e"
+    },
     {
       "repo": "planbrief",
       "message": "fix: a note that moved is not deleted by the next save",
@@ -279,13 +286,6 @@
       "short": "08734ef",
       "date": "2026-11-25T05:31:05Z",
       "url": "https://github.com/hexinzxq/tracesum/commit/08734eff8daebdc3c2eb54d1294f35e8d0daef2e"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: say when the bucket totals overlap each other",
-      "short": "6bf3e8f",
-      "date": "2026-11-25T04:30:29Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/6bf3e8f7c434a89942df151c475ca6df9cdb9221"
     }
   ]
 }
