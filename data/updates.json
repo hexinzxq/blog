@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T04:52:01Z",
+  "generated_at": "2026-12-12T04:38:55Z",
   "window_days": 14,
   "owner": "hexinzxq",
   "totals": {
-    "commits": 30,
+    "commits": 25,
     "repos": 3
   },
   "entries": [
@@ -181,41 +181,6 @@
       "short": "dabcb46",
       "date": "2026-11-28T05:30:40Z",
       "url": "https://github.com/hexinzxq/tracesum/commit/dabcb461ecaea7f7db03ff24a97c43793d8071c7"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: say when the trace has more than one renderer main",
-      "short": "8443d76",
-      "date": "2026-11-28T04:30:28Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/8443d76a424762271f5c1798834e652dccb4c8f4"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: tids are unique per process, not per trace",
-      "short": "3a4bb9b",
-      "date": "2026-11-28T00:01:28Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/3a4bb9b5d9cf1f730165d4d7ab11972f185fafcb"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: an unusable tid is a sentence, not a TypeError",
-      "short": "9308923",
-      "date": "2026-11-27T13:30:25Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/930892381357cd7865e241ebfdb1f7fc1f58e74b"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: a --kind name that matched nothing says so",
-      "short": "e63c52e",
-      "date": "2026-11-27T10:30:58Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/e63c52e79922d30a62cf2ca50f1c63ba1a630c98"
-    },
-    {
-      "repo": "tracesum",
-      "message": "fix: the page states the real criterion and who it drives",
-      "short": "2ca6909",
-      "date": "2026-11-27T05:30:55Z",
-      "url": "https://github.com/hexinzxq/tracesum/commit/2ca6909120118a0cb5296bd233e591302c5b7262"
     }
   ]
 }
