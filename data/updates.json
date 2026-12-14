@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T03:24:10Z",
+  "generated_at": "2026-12-14T02:44:43Z",
   "window_days": 14,
   "owner": "hexinzxq",
   "totals": {
-    "commits": 18,
+    "commits": 13,
     "repos": 1
   },
   "entries": [
@@ -97,41 +97,6 @@
       "short": "7dc3f0a",
       "date": "2026-11-30T04:30:19Z",
       "url": "https://github.com/hexinzxq/planbrief/commit/7dc3f0a06cb32d6dff00f5396fa814e8b5afdf5f"
-    },
-    {
-      "repo": "planbrief",
-      "message": "fix: a redraw keeps the notes that were typed but not saved",
-      "short": "bede8cf",
-      "date": "2026-11-30T00:00:27Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/bede8cfcab1b849c118f0a287697221b956e72e9"
-    },
-    {
-      "repo": "planbrief",
-      "message": "fix: notes saved on another plan are called out, not silently reused",
-      "short": "988cac2",
-      "date": "2026-11-29T13:30:41Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/988cac26b8b78544ca64fe783cbce46857b446db"
-    },
-    {
-      "repo": "planbrief",
-      "message": "fix: a --save path that cannot be written still keeps the note, and says so",
-      "short": "3658dd4",
-      "date": "2026-11-29T10:30:34Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/3658dd47561ee3ab82f7b7d65cd1110fe05b2801"
-    },
-    {
-      "repo": "planbrief",
-      "message": "fix: mark a quote that the brief cuts short",
-      "short": "5fb90b5",
-      "date": "2026-11-29T05:30:26Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/5fb90b5423c35a24cd2bce54c5cf96ffdafff474"
-    },
-    {
-      "repo": "planbrief",
-      "message": "fix: count notes, not blocks, in the brief header",
-      "short": "92da0f4",
-      "date": "2026-11-29T04:30:31Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/92da0f4ba2041e3ce6231d11ff161bd855fb5dbd"
     }
   ]
 }
