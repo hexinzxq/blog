@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T09:00:08Z",
+  "generated_at": "2026-12-16T05:17:46Z",
   "window_days": 14,
   "owner": "hexinzxq",
   "totals": {
-    "commits": 6,
+    "commits": 2,
     "repos": 1
   },
   "entries": [
@@ -20,34 +20,6 @@
       "short": "19c3a78",
       "date": "2026-12-02T05:31:33Z",
       "url": "https://github.com/hexinzxq/planbrief/commit/19c3a7824442eb803faf2e5aa4a45b38a37939bc"
-    },
-    {
-      "repo": "planbrief",
-      "message": "fix: the page counts the blocks that take a note",
-      "short": "4b08d7b",
-      "date": "2026-12-02T04:31:07Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/4b08d7b7da8efb30c44f4e0550eadaeaaad5b038"
-    },
-    {
-      "repo": "planbrief",
-      "message": "fix: a note on a horizontal rule no longer crashes the brief",
-      "short": "f9da20f",
-      "date": "2026-12-02T00:01:22Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/f9da20f528bdf2379799faffbb2d78f391e64e81"
-    },
-    {
-      "repo": "planbrief",
-      "message": "fix: a stale tab cannot delete the wrong note",
-      "short": "b80507a",
-      "date": "2026-12-01T13:30:28Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/b80507a3559a595d2d58fa5ae87c4bd26d5c28d6"
-    },
-    {
-      "repo": "planbrief",
-      "message": "feat: the brief dialog copies for real",
-      "short": "5a66bee",
-      "date": "2026-12-01T10:30:25Z",
-      "url": "https://github.com/hexinzxq/planbrief/commit/5a66bee3ee3da44a6a50ef5d13545c6b8a499af3"
     }
   ]
 }
